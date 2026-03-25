@@ -1,0 +1,13 @@
+services:
+  vitruvianos:
+    build: .
+    platform: linux/amd64
+    privileged: true
+    volumes:
+      - ./vitruvian_scripts:/scripts
+      - build-src:/build
+    stdin_open: true
+    tty: true
+
+volumes:
+  build-src:
